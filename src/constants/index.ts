@@ -13,11 +13,11 @@ export const STATUS_LABELS = {
 } as const;
 
 export const APP_CONFIG = {
-    name: "StudyDeck",
+    name: "StudyDeck (Web)",
     version: "2.1.7",
     author: "Yasin Ahmed",
-    sourceCodeUrl: "https://github.com/yazmiox/studydeck",
-    repoUrl: "https://github.com/yazmiox/studydeck",
+    sourceCodeUrl: "https://github.com/yazmiox/studydeck-web",
+    repoUrl: "https://github.com/yazmiox/studydeck-web",
     portfolioUrl: "https://yasinahmed.dev",
     aptabaseKey: "A-EU-0104961980"
 } as const;
